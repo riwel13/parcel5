@@ -1,0 +1,1 @@
+{"mappings":"AAAA;;;;;;;AAQA","sources":["src/style.css"],"sourcesContent":["#new-game {\r\n    width: 100px;\r\n    height: 50px;\r\n    background-color: green;\r\n    border-radius: 50px;\r\n}\r\n\r\n\r\n#sales-chart {\r\n    margin-top: 100px;\r\n}"],"names":[],"version":3,"file":"parcel5.2cdaf7bc.css.map","sourceRoot":"/__parcel_source_root/"}
